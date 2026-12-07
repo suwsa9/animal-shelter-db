@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <!-- This meta tag ensures that the website renders correctly across different device sizes, enhancing mobile responsiveness. -->
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <!-- Link to the external CSS stylesheet. Uncomment if you wish to customize or add styling. -->
+    <!-- <link rel="stylesheet" href="styles.css">   -->
+
+    <title>Database Application</title>
+</head>
+<body>
+<!-- ===================================================================================== -->
+<!-- Display the current status of the database connection.
+     !!HERE TO HELP U DEBUGGING, NOT REQUIRED IN YOUR OWN PROJECT!!
+     -->
+<h1>Database Connection Status:
+    <!-- An in-line placeholder to display connection status. -->
+    <span id="dbStatus"> </span>
+    <!-- A loading GIF, will be hided once get the status. -->
+    <img id="loadingGif" class="loading-gif" src="./loading_100px.gif" alt="Loading...">
+</h1>
+
+<br><hr><br> <!-- ========================================================================= -->
+
+<!-- Show 'AnimalsTable'.
+    Data will be fetched and inserted here dynamically using JavaScript. -->
+<h2>Show Animals Table</h2>
+<table id="animalstable" border="1">
+    <thead>
+    <tr>
+        <th>ID</th>
+        <th>Foster Postal Code</th>
+        <th>Foster Address</th>
+        <th>Foster Name</th>
+        <th>Shelter Postal Code</th>
+        <th>Shelter Address</th>
+        <th>Name</th>
+        <th>Species</th>
+    </tr>
+    </thead>
+    <tbody>
+    </tbody>
+</table>
+
+<br><hr><br> <!-- ========================================================================= -->
+
+<h2> Insert Values into Animals Table </h2>
+<form id="insertAnimalsTable">
+    ID: <input type="number" id="insertId" placeholder="Enter ID" required> <br><br>
+    Foster Postal Code: <input type="text" id="insertFosterPostalCode" placeholder="Enter Foster Postal Code" maxlength="6"> <br><br>
+    Foster Address: <input type="text" id="insertFosterAddress" placeholder="Insert Foster Address" maxlength="255"> <br><br>
+    Foster Name: <input type="text" id="insertFosterName" placeholder="Insert Foster Name" maxlength="100"> <br><br>
+    Shelter Postal Code: <input type="text" id="insertShelterPostalCode" placeholder="Insert Shelter Postal Code" maxlength="6" required> <br><br>
+    Shelter Address: <input type="text" id="insertShelterAddress" placeholder="Insert Shelter Address" maxlength="255" required> <br><br>
+    Name: <input type="text" id="insertName" placeholder="Enter Name" maxlength="100"> <br><br>
+    Species: <input type="text" id="insertSpecies" placeholder="Enter Species" maxlength="100" required> <br><br>
+    <button type="submit"> insert </button> <br>
+</form>
+<div id="insertResultMsg"></div>
+
+<!-- ===================================================================================== -->
+<!-- External JavaScript file that contains the functionality/logic for the operations above. -->
+<script src="scripts.js"></script>
+</body>
+</html>
